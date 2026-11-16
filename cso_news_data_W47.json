@@ -1,0 +1,49 @@
+{
+  "year": "2026",
+  "week": "47",
+  "month": "11",
+  "news": [
+    {
+      "title": "\"신고제만으론 역부족\"…법조계 'CSO 핀셋규제' 해법 제시",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YSE9JUUtUalloLUxZZFBuRTNpVng0dEc1bDRZWVIwWmFQNmEwblhyX0ljQ193S1laVUlvaDNTQ21rYk16QWtOZjM4T0d4R0NxTDY2a3Zn?oc=5",
+      "date": "2026.11.06",
+      "source": "데일리팜",
+      "summary": "법조계에서는 CSO 신고제만으로는 불법 리베이트를 막기에 한계가 있다고 지적했다. 이에 따라 문제 영역을 골라 규제하는 '핀셋규제' 방안이 해법으로 제시됐다.",
+      "insight": "신고제 외에 추가 규제가 나올 가능성에 대비해 ProMR로 위탁 계약서와 정산 내역을 5년간 체계적으로 보관해 두는 것이 좋다."
+    },
+    {
+      "title": "CSO 규제 논의 '연내 마무리'···수수료·재위탁 손질",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WZ2VWQ0dUQWxfSTFGRVlsVUxFQXJaYzNab29OTExrWGZfeHhTQWZqMUhyQ2R4bzdGcnJ6THNxeTlxZTFvZU5vUnFoaDF3b2tuSE5ZRFhHU09mQXhWZEZ4b3Y1VGdEOEROOHE4?oc=5",
+      "date": "2026.11.02",
+      "source": "메디칼업저버",
+      "summary": "CSO 규제 논의가 연내 마무리될 예정이며, 수수료와 재위탁 관련 기준을 손질하는 방향이 거론된다.",
+      "insight": "수수료 구조와 재위탁 현황을 미리 점검하고 ProMR의 EDI 자동정산으로 수수료 내역을 투명하게 관리하면 제도 확정 후 대응이 쉬워진다."
+    },
+    {
+      "title": "“영업 맡겼다고 끝?”.… CSO 규제 강화에 제약업계 긴장",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02d3Z0VGhVZEUwQ1dfLWt1bkpHcEdFMThyWXlPYmRxOE1PZlp0M2lLdE5lU1loMXhwZW5aQVJNOFE1VjdpNEFSS0dzYWRkVFNNNWJMc0hoTWdYeHFsN0lNOGp6a1B5TlVMcEVBYWVGR2jSAXRBVV95cUxOZXZNT0lHeEVyemt5U09VTDJpbnltTzZNczNMQUl1TnMxcGVtZE1UVWlfX1BqVGlqOHMxeklLVlU2UWVRdFFZTlVHQ3p6NVF0cTZFUzNUOHUzSVZUY0h3UW1QMm14c2IzTDdvZWI4OUN3ck1BUQ?oc=5",
+      "date": "2026.11.02",
+      "source": "IT조선",
+      "summary": "CSO 규제가 강화되면서 영업을 위탁하더라도 제약사의 관리 책임이 커질 수 있다는 점에서 업계가 긴장하고 있다.",
+      "insight": "위탁사와 수탁사 모두 CSO 신고제 대응 체계를 갖추고, ProMR로 계약과 영업활동 기록을 일원화해 두는 것이 유리하다."
+    },
+    {
+      "title": "CSO 수수료 직접 규제 '난색'…신고·관리 체계 강화 가닥",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UZ2xSRjh2OTZ6N0k5OVFScERtME5nZ1BjenptMEN1dFpNQ094ZjlBdDFoZkhIdnZIZ0RJQklwZkV3ckhFMkRUOWRkRklacHlkamJkbDRB?oc=5",
+      "date": "2026.10.26",
+      "source": "데일리팜",
+      "summary": "CSO 수수료를 직접 규제하는 방안에는 난색을 보이는 가운데, 신고와 관리 체계를 강화하는 쪽으로 방향이 잡히고 있다.",
+      "insight": "수수료 상한 같은 직접 규제보다 신고·관리 의무가 먼저 강화될 수 있으므로 ProMR로 신고 대상 정보를 상시 정리해 두는 것이 좋다."
+    },
+    {
+      "title": "제약업계, CSO 수수료 상한제·재위탁 제한 셀프 규제 추진",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zQ196R1ZUeHlMeGcxTTFIcExRZnhEc2M5N2dwYUEwLTZhOUNqamJZUmxvSkhYbm1oWWNVMkRlTFNNN245SUN2RjdxWVRic3NIRTFaQjJB?oc=5",
+      "date": "2026.10.21",
+      "source": "데일리팜",
+      "summary": "제약업계가 CSO 수수료 상한제와 재위탁 제한을 골자로 하는 자율 규제를 추진한다.",
+      "insight": "자율 규제가 시행되면 수수료율과 재위탁 여부가 계약 조건에 직접 영향을 주므로, ProMR 정산 데이터로 현행 수수료 수준을 미리 확인해 두자."
+    }
+  ],
+  "cover_image_url": "https://raw.githubusercontent.com/tntbrain1/NEWS/main/covers/W47.png",
+  "cover_local_path": "covers/W47.png"
+}
