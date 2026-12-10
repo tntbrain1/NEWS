@@ -3,694 +3,1007 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CSO 위클리 매거진 | 2026년 12월 49주차</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+<title>CSO 위클리 매거진 | 2026년 12월 50주차</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --primary: #1a2c4e;
-    --accent: #e63946;
-    --accent2: #f4a261;
-    --gold: #f7c948;
-    --light-bg: #f4f6fa;
+    --navy: #0d1b2a;
+    --navy-mid: #1a2a3a;
+    --navy-light: #243447;
+    --red: #e63946;
+    --red-dark: #c1121f;
+    --blue: #2563eb;
+    --blue-light: #3b82f6;
+    --green: #059669;
+    --yellow: #d97706;
+    --gray-50: #f8fafc;
+    --gray-100: #f1f5f9;
+    --gray-200: #e2e8f0;
+    --gray-300: #cbd5e1;
+    --gray-500: #64748b;
+    --gray-700: #334155;
+    --gray-900: #0f172a;
     --white: #ffffff;
-    --text: #1f2937;
-    --text-muted: #6b7280;
-    --border: #e5e7eb;
-    --card-shadow: 0 4px 20px rgba(0,0,0,0.08);
-    --radius: 14px;
+    --radius: 12px;
+    --radius-lg: 20px;
+    --shadow: 0 4px 20px rgba(0,0,0,0.08);
+    --shadow-lg: 0 8px 40px rgba(0,0,0,0.12);
   }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: 'Noto Sans KR', sans-serif; background: var(--light-bg); color: var(--text); line-height: 1.65; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--gray-50);
+    color: var(--gray-900);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { text-decoration: none; color: inherit; }
 
   /* ===== HEADER ===== */
-  .site-header {
-    background: var(--primary);
-    padding: 18px 24px;
-    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  .header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 0;
   }
-  .site-header .logo-area { display: flex; align-items: center; gap: 14px; }
-  .site-header .mag-icon { width: 44px; height: 44px; background: var(--accent); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; }
-  .site-header h1 { font-size: 1.15rem; font-weight: 700; color: var(--white); letter-spacing: -0.3px; }
-  .site-header .week-badge { font-size: 0.75rem; color: rgba(255,255,255,0.6); margin-top: 2px; }
-  .site-header .promr-logo-pill {
-    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2);
-    border-radius: 999px; padding: 7px 16px; color: var(--white); font-size: 0.8rem; font-weight: 600;
-    text-decoration: none; white-space: nowrap;
+  .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
   }
-  .site-header .promr-logo-pill span { color: var(--accent); }
+  .header-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .header-logo .mag-icon {
+    width: 44px; height: 44px;
+    background: var(--red);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--white);
+  }
+  .header-logo .mag-title {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+  .header-logo .mag-sub {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 2px;
+  }
+  .promr-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.9);
+  }
+  .promr-badge .dot { width: 8px; height: 8px; background: #22c55e; border-radius: 50%; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.4;} }
+
+  .header-main {
+    padding: 24px;
+  }
+  .header-date {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+  .header-h1 {
+    font-size: clamp(22px, 4vw, 36px);
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  .header-h1 span { color: var(--red); }
+  .header-desc {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+  }
+  .header-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .header-tag {
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.8);
+  }
 
   /* ===== PROMR BANNER ===== */
   .promr-banner {
-    background: linear-gradient(135deg, #c0392b 0%, #e63946 50%, #c0392b 100%);
-    padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+    background: linear-gradient(135deg, #c1121f 0%, #e63946 50%, #ff6b6b 100%);
+    color: var(--white);
+    padding: 20px 24px;
   }
-  .promr-banner .txt h2 { font-size: 1.05rem; font-weight: 800; color: var(--white); }
-  .promr-banner .txt p { font-size: 0.8rem; color: rgba(255,255,255,0.88); margin-top: 3px; }
-  .promr-banner .btn-group { display: flex; gap: 10px; flex-wrap: wrap; }
-  .btn-white {
-    background: var(--white); color: var(--accent); font-weight: 700; font-size: 0.82rem;
-    border: none; border-radius: 999px; padding: 9px 20px; cursor: pointer; text-decoration: none;
-    white-space: nowrap; transition: transform .15s;
+  .promr-banner-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
   }
-  .btn-white:hover { transform: scale(1.03); }
-  .btn-outline {
-    background: transparent; color: var(--white); font-weight: 600; font-size: 0.82rem;
-    border: 1.5px solid rgba(255,255,255,0.7); border-radius: 999px; padding: 9px 20px;
-    cursor: pointer; text-decoration: none; white-space: nowrap;
+  .promr-banner-text h2 {
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 4px;
   }
+  .promr-banner-text p {
+    font-size: 12px;
+    opacity: 0.9;
+  }
+  .promr-btn {
+    display: inline-block;
+    background: var(--white);
+    color: var(--red);
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 13px;
+    white-space: nowrap;
+    transition: transform 0.2s;
+  }
+  .promr-btn:hover { transform: translateY(-1px); }
 
   /* ===== HERO ===== */
   .hero {
-    background: linear-gradient(135deg, #0f1f3d 0%, #1a2c4e 60%, #2d4270 100%);
-    padding: 40px 24px; text-align: center;
+    background: var(--navy-mid);
+    color: var(--white);
+    padding: 24px;
   }
-  .hero .date-pill { display: inline-block; background: rgba(230,57,70,0.3); color: #ff8080; border: 1px solid rgba(230,57,70,0.4); border-radius: 999px; padding: 5px 16px; font-size: 0.75rem; font-weight: 600; margin-bottom: 14px; }
-  .hero h2 { font-size: 1.5rem; font-weight: 900; color: var(--white); letter-spacing: -0.5px; margin-bottom: 10px; }
-  .hero .sub { font-size: 0.88rem; color: rgba(255,255,255,0.65); margin-bottom: 30px; }
-  .stats-row { display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; }
-  .stat-item { text-align: center; }
-  .stat-item .num { font-size: 2rem; font-weight: 900; color: var(--gold); }
-  .stat-item .lbl { font-size: 0.72rem; color: rgba(255,255,255,0.6); margin-top: 2px; }
+  .hero-title {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--red);
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+  }
+  .stat-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 14px;
+    text-align: center;
+  }
+  .stat-card .stat-num {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1;
+  }
+  .stat-card .stat-num span { font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.6); }
+  .stat-card .stat-label {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 4px;
+  }
+  .stat-up { color: #4ade80 !important; }
+  .stat-down { color: #f87171 !important; }
 
   /* ===== CONTAINER ===== */
   .container { max-width: 900px; margin: 0 auto; padding: 0 16px; }
 
-  /* ===== SECTION LABEL ===== */
-  .section-head { margin: 36px 0 18px; display: flex; align-items: center; gap: 10px; }
-  .section-head .icon { width: 36px; height: 36px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
-  .icon-red { background: rgba(230,57,70,0.1); }
-  .icon-blue { background: rgba(26,44,78,0.1); }
-  .icon-green { background: rgba(16,185,129,0.1); }
-  .icon-purple { background: rgba(139,92,246,0.1); }
-  .section-head h3 { font-size: 1.1rem; font-weight: 800; color: var(--primary); }
-  .section-head .cnt { margin-left: auto; background: var(--primary); color: var(--white); border-radius: 999px; padding: 3px 11px; font-size: 0.72rem; font-weight: 700; }
+  /* ===== SECTION HEADER ===== */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 0 12px;
+  }
+  .section-header .section-icon {
+    font-size: 20px;
+  }
+  .section-header h2 {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--gray-900);
+  }
+  .section-header .section-count {
+    background: var(--red);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 20px;
+  }
 
   /* ===== TOP3 ===== */
-  .top3-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; margin-bottom: 10px; }
+  .top3-section {
+    background: var(--white);
+    padding: 24px;
+    margin-bottom: 0;
+  }
+  .top3-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #fef3c7, #fde68a);
+    color: #92400e;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+  .top3-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
   .top3-card {
-    background: var(--white); border-radius: var(--radius); padding: 20px;
-    box-shadow: var(--card-shadow); border-top: 4px solid var(--accent); position: relative; overflow: hidden;
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
   }
-  .top3-card::before {
-    content: ''; position: absolute; top: 0; right: 0; width: 80px; height: 80px;
-    background: radial-gradient(circle at top right, rgba(230,57,70,0.07) 0%, transparent 70%);
+  .top3-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
   }
-  .top3-rank { font-size: 2.5rem; font-weight: 900; color: var(--accent); opacity: 0.15; position: absolute; top: 10px; right: 16px; line-height: 1; }
-  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
-  .badge { border-radius: 999px; padding: 3px 10px; font-size: 0.68rem; font-weight: 700; }
-  .badge-red { background: #fff0f0; color: var(--accent); }
-  .badge-blue { background: #eef2ff; color: #3730a3; }
-  .badge-green { background: #ecfdf5; color: #065f46; }
-  .badge-purple { background: #f5f3ff; color: #6d28d9; }
-  .badge-gray { background: #f3f4f6; color: #374151; }
-  .badge-gold { background: #fffbeb; color: #92400e; }
-  .news-title { font-size: 0.95rem; font-weight: 700; color: var(--primary); margin-bottom: 10px; line-height: 1.4; }
-  .news-title a { text-decoration: none; color: inherit; }
-  .news-title a:hover { color: var(--accent); }
-  .news-body { font-size: 0.82rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 12px; }
+  .top3-card:nth-child(1) { border-color: #fbbf24; }
+  .top3-card:nth-child(2) { border-color: #94a3b8; }
+  .top3-card:nth-child(3) { border-color: #cd7c2f; }
+  .top3-card-header {
+    padding: 12px 14px 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .rank-badge {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 800; color: var(--white);
+    flex-shrink: 0;
+  }
+  .rank-1 { background: linear-gradient(135deg, #f59e0b, #d97706); }
+  .rank-2 { background: linear-gradient(135deg, #94a3b8, #64748b); }
+  .rank-3 { background: linear-gradient(135deg, #cd7c2f, #a86020); }
+  .top3-card-header .source-badge {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: var(--gray-100);
+    color: var(--gray-500);
+  }
+  .top3-card-body { padding: 0 14px 14px; }
+  .top3-card-body h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--gray-900);
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+  .top3-card-body h3 a:hover { color: var(--blue); text-decoration: underline; }
+  .top3-card-body p {
+    font-size: 12px;
+    color: var(--gray-500);
+    line-height: 1.6;
+  }
   .insight-box {
-    background: linear-gradient(135deg, #fff7f0, #fff0f0); border-left: 3px solid var(--accent);
-    border-radius: 8px; padding: 10px 12px; font-size: 0.78rem; color: #7c2d12; line-height: 1.6;
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    border-left: 3px solid var(--blue-light);
+    border-radius: 0 8px 8px 0;
+    padding: 10px 12px;
+    margin-top: 10px;
+    font-size: 11px;
+    color: #1e40af;
+    line-height: 1.6;
   }
-  .insight-box .ib-label { font-weight: 700; margin-bottom: 3px; color: var(--accent); }
-  .meta-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
-  .meta-source { font-size: 0.7rem; font-weight: 600; background: var(--primary); color: var(--white); border-radius: 4px; padding: 2px 7px; }
-  .meta-date { font-size: 0.7rem; color: var(--text-muted); }
-  .score-pill { margin-left: auto; background: var(--gold); color: #78350f; border-radius: 999px; padding: 2px 10px; font-size: 0.7rem; font-weight: 800; }
+  .insight-box strong { display: block; margin-bottom: 3px; font-size: 11px; }
 
   /* ===== NEWS CARDS ===== */
-  .news-grid { display: grid; gap: 16px; margin-bottom: 10px; }
+  .news-section {
+    padding: 0 0 20px;
+  }
+  .news-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
   .news-card {
-    background: var(--white); border-radius: var(--radius); padding: 20px;
-    box-shadow: var(--card-shadow); border-left: 4px solid transparent; display: flex; gap: 16px;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-left: 4px solid var(--gray-200);
   }
-  .news-card.red { border-left-color: var(--accent); }
-  .news-card.blue { border-left-color: #3b82f6; }
-  .news-card.green { border-left-color: #10b981; }
-  .news-card.purple { border-left-color: #8b5cf6; }
-  .news-num { width: 32px; height: 32px; border-radius: 8px; background: var(--light-bg); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 800; color: var(--primary); flex-shrink: 0; }
-  .news-content { flex: 1; min-width: 0; }
+  .news-card:hover {
+    transform: translateX(4px);
+    box-shadow: var(--shadow-lg);
+  }
+  .news-card.cat-cso { border-left-color: var(--red); }
+  .news-card.cat-policy { border-left-color: var(--blue); }
+  .news-card.cat-market { border-left-color: var(--green); }
+  .news-card.cat-generic { border-left-color: var(--yellow); }
 
-  /* ===== PROMR FEATURES ===== */
+  .news-card-inner { padding: 16px; }
+  .news-card-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+  .num-badge {
+    width: 24px; height: 24px;
+    background: var(--gray-100);
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 800; color: var(--gray-500);
+    flex-shrink: 0;
+  }
+  .cat-tag {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+  .cat-tag.red { background: #fee2e2; color: #991b1b; }
+  .cat-tag.blue { background: #dbeafe; color: #1e40af; }
+  .cat-tag.green { background: #d1fae5; color: #065f46; }
+  .cat-tag.yellow { background: #fef3c7; color: #92400e; }
+  .source-mini {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 7px;
+    background: var(--gray-100);
+    border-radius: 4px;
+    color: var(--gray-500);
+  }
+  .date-mini {
+    font-size: 10px;
+    color: var(--gray-300);
+    margin-left: auto;
+  }
+  .news-card-inner h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--gray-900);
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+  .news-card-inner h3 a:hover { color: var(--blue); text-decoration: underline; }
+  .news-card-inner p {
+    font-size: 13px;
+    color: var(--gray-500);
+    line-height: 1.65;
+    margin-bottom: 10px;
+  }
+
+  /* ===== PROMR FEATURES BLOCK ===== */
   .promr-features {
-    background: linear-gradient(135deg, #0f1f3d, #1e3560);
-    border-radius: var(--radius); padding: 36px 24px; margin: 36px 0;
+    background: var(--navy);
+    color: var(--white);
+    padding: 32px 24px;
+    margin: 24px 0;
+    border-radius: var(--radius-lg);
   }
-  .promr-features .header { text-align: center; margin-bottom: 28px; }
-  .promr-features .header .tag { display: inline-block; background: rgba(230,57,70,0.2); color: #ff8080; border-radius: 999px; padding: 5px 16px; font-size: 0.72rem; font-weight: 700; margin-bottom: 10px; }
-  .promr-features .header h2 { font-size: 1.3rem; font-weight: 900; color: var(--white); letter-spacing: -0.5px; }
-  .promr-features .header p { font-size: 0.82rem; color: rgba(255,255,255,0.6); margin-top: 6px; }
-  .features-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; margin-bottom: 24px; }
-  .feat-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 18px; }
-  .feat-icon { font-size: 1.8rem; margin-bottom: 8px; }
-  .feat-card h4 { font-size: 0.88rem; font-weight: 700; color: var(--white); margin-bottom: 5px; }
-  .feat-card p { font-size: 0.75rem; color: rgba(255,255,255,0.55); line-height: 1.55; }
-  .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
-  .btn-cta-main {
-    background: var(--accent); color: var(--white); font-weight: 800; font-size: 0.9rem;
-    border: none; border-radius: 999px; padding: 13px 28px; cursor: pointer; text-decoration: none;
+  .promr-features h2 {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 6px;
   }
-  .btn-cta-store {
-    background: rgba(255,255,255,0.1); color: var(--white); font-weight: 600; font-size: 0.82rem;
-    border: 1.5px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 13px 22px;
-    cursor: pointer; text-decoration: none;
+  .promr-features h2 span { color: var(--red); }
+  .promr-features .promr-sub {
+    text-align: center;
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 24px;
   }
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .feature-item {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 14px;
+  }
+  .feature-item .fi-icon { font-size: 22px; margin-bottom: 8px; }
+  .feature-item .fi-title { font-size: 13px; font-weight: 700; margin-bottom: 4px; }
+  .feature-item .fi-desc { font-size: 11px; color: rgba(255,255,255,0.5); line-height: 1.5; }
+  .promr-cta {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: transform 0.2s, opacity 0.2s;
+  }
+  .cta-btn:hover { transform: translateY(-2px); opacity: 0.9; }
+  .cta-btn.primary { background: var(--red); color: var(--white); }
+  .cta-btn.secondary { background: rgba(255,255,255,0.1); color: var(--white); border: 1px solid rgba(255,255,255,0.2); }
+  .cta-btn.app { background: #1a1a2e; color: var(--white); border: 1px solid rgba(255,255,255,0.15); }
 
   /* ===== FOOTER ===== */
-  footer { background: var(--primary); padding: 28px 24px; text-align: center; }
-  footer .sources { font-size: 0.72rem; color: rgba(255,255,255,0.45); margin-bottom: 10px; line-height: 2; }
-  footer .sources strong { color: rgba(255,255,255,0.65); }
-  footer .copy { font-size: 0.7rem; color: rgba(255,255,255,0.3); }
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.4);
+    padding: 24px;
+    font-size: 11px;
+    text-align: center;
+    line-height: 1.8;
+  }
+  footer strong { color: rgba(255,255,255,0.7); font-size: 12px; }
+  footer .sources {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  footer .source-pill {
+    background: rgba(255,255,255,0.08);
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    color: rgba(255,255,255,0.5);
+  }
 
   /* ===== DIVIDER ===== */
-  .divider { height: 1px; background: var(--border); margin: 8px 0; }
+  .divider { height: 1px; background: var(--gray-100); margin: 8px 0; }
 
-  /* ===== MOBILE ===== */
+  /* ===== RESPONSIVE ===== */
   @media (max-width: 600px) {
-    .hero h2 { font-size: 1.2rem; }
-    .stats-row { gap: 20px; }
-    .stat-item .num { font-size: 1.6rem; }
-    .news-card { flex-direction: column; gap: 10px; }
-    .promr-banner { flex-direction: column; }
-    .site-header { flex-direction: column; align-items: flex-start; }
+    .header-top { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .promr-banner-inner { flex-direction: column; }
+    .top3-grid { grid-template-columns: 1fr; }
+    .hero-stats { grid-template-columns: repeat(2, 1fr); }
   }
 </style>
 </head>
 <body>
 
 <!-- HEADER -->
-<header class="site-header">
-  <div class="logo-area">
-    <div class="mag-icon">📰</div>
-    <div>
-      <h1>CSO 위클리 매거진</h1>
-      <div class="week-badge">2026년 12월 · 제49호 · 매주 금요일 발행</div>
+<header class="header">
+  <div class="header-top">
+    <div class="header-logo">
+      <div class="mag-icon">C</div>
+      <div>
+        <div class="mag-title">CSO 위클리 매거진</div>
+        <div class="mag-sub">의약품 판매대행 전문 뉴스레터</div>
+      </div>
+    </div>
+    <div class="promr-badge">
+      <div class="dot"></div>
+      ProMR 공식 뉴스레터
     </div>
   </div>
-  <a href="https://promr.co.kr" class="promr-logo-pill" target="_blank">⚡ <span>ProMR</span> — CSO 전용 SaaS</a>
+  <div class="header-main">
+    <div class="header-date">📅 2026년 12월 10일 목요일 · 2026년 50주차</div>
+    <h1 class="header-h1">CSO 업계 <span>격변의 연말</span><br>약가·규제 쌍두마차</h1>
+    <p class="header-desc">제네릭 약가 45% 개편과 약사법 개정안 발의 임박 — 한 주간 핵심 뉴스 15선</p>
+    <div class="header-tags">
+      <span class="header-tag">🔴 약사법 개정 임박</span>
+      <span class="header-tag">📉 수수료 양극화</span>
+      <span class="header-tag">📋 지출보고서 공개</span>
+      <span class="header-tag">💊 셀트리온·대웅바이오</span>
+      <span class="header-tag">📊 ETC 처방 분석</span>
+    </div>
+  </div>
 </header>
 
 <!-- PROMR BANNER -->
 <div class="promr-banner">
-  <div class="txt">
-    <h2>🚀 프로엠알(ProMR) — CSO·CMR 전용 제약영업 SaaS 플랫폼 No.1 · 특허 등록</h2>
-    <p>EDI 자동정산 · CSO 신고제 완벽 대응 · 계약·지출 5년 보관 · 제약사-CSO 매칭 플랫폼</p>
-  </div>
-  <div class="btn-group">
-    <a href="https://promr.co.kr" class="btn-white" target="_blank">🆓 무료 시작하기</a>
-    <a href="https://play.google.com/store/apps/details?id=kr.co.promr" class="btn-outline" target="_blank">📱 Android</a>
-    <a href="https://apps.apple.com/kr/app/pro-mr/id1602955117" class="btn-outline" target="_blank">🍎 iOS</a>
+  <div class="container">
+    <div class="promr-banner-inner">
+      <div class="promr-banner-text">
+        <h2>🚀 프로엠알(ProMR) — CSO·CMR 전용 제약영업 SaaS 플랫폼 No.1 · 특허 등록</h2>
+        <p>EDI 자동정산 · CSO 신고제 완벽 대응 · 계약·지출 5년 보관 · 무료로 시작하세요</p>
+      </div>
+      <a href="https://promr.co.kr" target="_blank" class="promr-btn">무료 시작하기 →</a>
+    </div>
   </div>
 </div>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="date-pill">📅 2026년 12월 3일 (목) · 49주차</div>
-  <h2>약가인하·CSO관리 책임법 · 수수료 양극화<br>제약영업 판도가 바뀐다</h2>
-  <p class="sub">지난 7일간 CSO·제약영업 핵심 뉴스 15건 선별 | 출처: 9개 주요 언론사</p>
-  <div class="stats-row">
-    <div class="stat-item">
-      <div class="num">15</div>
-      <div class="lbl">선별 뉴스 건수</div>
-    </div>
-    <div class="stat-item">
-      <div class="num">48.5%</div>
-      <div class="lbl">ETC 중 CSO 브랜드 비율</div>
-    </div>
-    <div class="stat-item">
-      <div class="num">45%</div>
-      <div class="lbl">신규 제네릭 약가 산정률</div>
-    </div>
-    <div class="stat-item">
-      <div class="num">2만+</div>
-      <div class="lbl">신고 CSO 업체 수</div>
+<!-- HERO STATS -->
+<div class="hero">
+  <div class="container">
+    <div class="hero-title">📊 이번 주 핵심 수치</div>
+    <div class="hero-stats">
+      <div class="stat-card">
+        <div class="stat-num stat-down">45<span>%</span></div>
+        <div class="stat-label">제네릭 약가 산정률 (2026년 8월~)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num stat-down">42.9<span>%</span></div>
+        <div class="stat-label">CSO 평균 수수료율 (복지부 조사)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num stat-up">1.5<span>만+</span></div>
+        <div class="stat-label">신고 CSO 사업자 수</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">48.5<span>%</span></div>
+        <div class="stat-label">원외 ETC 중 CSO 취급 비중</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num stat-down">10<span>+곳</span></div>
+        <div class="stat-label">11월 CSO 영업종료 제약사</div>
+      </div>
     </div>
   </div>
-</section>
+</div>
 
-<!-- MAIN CONTENT -->
+<!-- TOP 3 -->
+<div class="top3-section">
+  <div class="container">
+    <div class="top3-label">🏆 이번 주 TOP 3 핵심 뉴스</div>
+    <div class="top3-grid">
+
+      <!-- TOP 1 -->
+      <div class="top3-card">
+        <div class="top3-card-header">
+          <div class="rank-badge rank-1">1</div>
+          <span class="source-badge">데일리팜</span>
+          <span class="source-badge" style="background:#fee2e2;color:#991b1b;">CSO 직접이슈</span>
+        </div>
+        <div class="top3-card-body">
+          <h3><a href="https://dailypharm.com/user/news/345193" target="_blank">약가인하 앞둔 제약사들, CSO 영업 허수 줄이기 본격화</a></h3>
+          <p>제네릭 약가 45% 개편을 앞두고 11월에만 10곳 이상의 제약사가 품목 중단·CSO 영업 종료를 통보했다. 수익성 없는 품목의 과도한 CSO 의존을 끊고 내실화에 나선 것으로 분석된다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            파트너 제약사에서 품목 종료 공문이 올 경우 미수금 정산 타임라인과 계약 해지 조건을 즉시 확인하세요. 수익성 낮은 품목에 에너지를 집중하기보다 대체 품목 확보에 선제 대응이 필요합니다.
+          </div>
+        </div>
+      </div>
+
+      <!-- TOP 2 -->
+      <div class="top3-card">
+        <div class="top3-card-header">
+          <div class="rank-badge rank-2">2</div>
+          <span class="source-badge">메디칼타임즈</span>
+          <span class="source-badge" style="background:#fee2e2;color:#991b1b;">CSO 직접이슈</span>
+        </div>
+        <div class="top3-card-body">
+          <h3><a href="https://www.medicaltimes.com/Main/News/NewsView.html?ID=1167835" target="_blank">약가 인하 직격탄…제약 CSO업계 수익 구조 붕괴 기로</a></h3>
+          <p>제네릭 약가가 45%로 하락하면 중소 제약사의 평균 영업이익률 10%대 구조에서 CSO 수수료 지급 여력이 사실상 바닥난다는 경고가 나왔다. CSO 업계의 수익 구조 근본적 재편이 불가피하다는 분석이다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            매출 대비 수수료율보다 처방액 절대 규모로 품목 선택 기준을 재설정할 필요가 있습니다. 약가가 낮아져도 처방 볼륨이 큰 품목에 집중해야 안정적 수익을 유지할 수 있습니다.
+          </div>
+        </div>
+      </div>
+
+      <!-- TOP 3 -->
+      <div class="top3-card">
+        <div class="top3-card-header">
+          <div class="rank-badge rank-3">3</div>
+          <span class="source-badge">시사저널e</span>
+          <span class="source-badge" style="background:#fee2e2;color:#991b1b;">파트너사 동향</span>
+        </div>
+        <div class="top3-card-body">
+          <h3><a href="https://www.sisajournal-e.com/news/articleView.html?idxno=424279" target="_blank">[단독] 셀트리온제약 CSO 수수료율 입수…223개 품목 최고 '60%' 비만藥</a></h3>
+          <p>시사저널e가 단독 입수한 자료에 따르면 셀트리온제약 CSO 계약 품목 223개의 수수료율이 최고 60%까지 달하는 것으로 나타났다. 비만 치료제 품목의 수수료가 가장 높았으며, 이는 국감 쟁점으로도 이어졌다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            고수수료 품목은 약가 인하 및 규제 강화 시 수수료 삭감 1순위가 됩니다. 셀트리온제약 취급 CSO는 계약 갱신 협상에서 수수료율 조정 가능성을 사전에 반영한 수익 시뮬레이션이 필요합니다.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- NEWS SECTIONS -->
 <div class="container">
 
-  <!-- TOP 3 -->
-  <div class="section-head">
-    <div class="icon icon-red">🏆</div>
-    <h3>이번 주 TOP 3 핵심 뉴스</h3>
-    <span class="cnt">최고 중요도</span>
-  </div>
-
-  <div class="top3-grid">
-    <!-- TOP 1 -->
-    <div class="top3-card">
-      <div class="top3-rank">1</div>
-      <div class="badge-row">
-        <span class="badge badge-red">🔴 CSO 직접 이슈</span>
-        <span class="badge badge-blue">규제·정책</span>
-      </div>
-      <div class="meta-row">
-        <span class="meta-source">메디칼업저버</span>
-        <span class="meta-date">2026.12</span>
-        <span class="score-pill">92점</span>
-      </div>
-      <div class="news-title">
-        <a href="https://www.monews.co.kr/news/articleView.html?idxno=415681" target="_blank">
-          제약사 'CSO 관리책임' 주체로…12월 약사법 개정안 발의 전망
-        </a>
-      </div>
-      <div class="news-body">
-        보건복지부가 제약기업에 CSO 관리·감독 책임을 부여하는 약사법 개정안을 국회와 협의 중이며, 이르면 12월 의원입법으로 발의될 전망이다. 재위탁 CSO까지 추적 가능하도록 위탁 경로 보고 의무화가 핵심이다.
-      </div>
-      <div class="insight-box">
-        <div class="ib-label">💡 CSO 실무 인사이트</div>
-        법 개정 시 모든 CSO가 위탁 경로를 제약사에 보고해야 하므로, 재위탁 구조로 운영 중인 업체는 계약 체계를 단순화하고 지출보고서를 사전 정비할 것. ProMR의 계약·지출 5년 보관 기능이 즉시 대응 도구가 된다.
-      </div>
+  <!-- SECTION: CSO 직접 이슈 -->
+  <div class="news-section">
+    <div class="section-header">
+      <span class="section-icon">🔴</span>
+      <h2>CSO 직접 이슈</h2>
+      <span class="section-count">5건</span>
     </div>
+    <div class="news-grid">
 
-    <!-- TOP 2 -->
-    <div class="top3-card">
-      <div class="top3-rank">2</div>
-      <div class="badge-row">
-        <span class="badge badge-red">🔴 CSO 직접 이슈</span>
-        <span class="badge badge-gold">시장 분석</span>
+      <div class="news-card cat-cso">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">4</div>
+            <span class="cat-tag red">CSO 직접이슈</span>
+            <span class="source-mini">데일리팜</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://m.dailypharm.com/user/news/345190" target="_blank">허리띠 졸라매거나 100% 베팅…CSO 수수료 양극화</a></h3>
+          <p>약가 인하를 앞두고 제약사들의 CSO 전략이 극단으로 나뉘고 있다. 일부는 수익성 없는 품목의 수수료를 대폭 삭감하는 반면, 신규 처방처 확보를 위해 처방액 전액(100%)을 수수료로 내거는 제약사도 등장했다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            100% 수수료 품목은 단기 수익보다 처방 처를 확보하려는 제약사의 전략적 의도를 파악하는 것이 중요합니다. 계약 기간과 약가 인하 이후 수수료 조정 조항을 반드시 확인하세요.
+          </div>
+        </div>
       </div>
-      <div class="meta-row">
-        <span class="meta-source">메디칼업저버</span>
-        <span class="meta-date">2026.12</span>
-        <span class="score-pill">89점</span>
-      </div>
-      <div class="news-title">
-        <a href="https://www.monews.co.kr/news/articleView.html?idxno=416087" target="_blank">
-          원외 ETC 브랜드 절반 'CSO'…처방전 4장 중 3장에 포함
-        </a>
-      </div>
-      <div class="news-body">
-        BRP커넥트 분석에 따르면 원외 ETC 브랜드 1만577개 중 5131개(48.5%)가 CSO 취급 브랜드로 확인됐다. 처방전 4장 중 3장에는 CSO 취급 의약품이 1개 이상 포함되어 CSO의 시장 지배력이 확인됐다.
-      </div>
-      <div class="insight-box">
-        <div class="ib-label">💡 CSO 실무 인사이트</div>
-        CSO가 없으면 사실상 절반의 처방 품목이 움직이지 않는 현실이 수치로 증명됐다. 신규 품목 계약 협상 시 이 데이터를 활용해 제약사와의 수수료 협상력을 높일 수 있다.
-      </div>
-    </div>
 
-    <!-- TOP 3 -->
-    <div class="top3-card">
-      <div class="top3-rank">3</div>
-      <div class="badge-row">
-        <span class="badge badge-red">🔴 CSO 직접 이슈</span>
-        <span class="badge badge-purple">수수료</span>
+      <div class="news-card cat-cso">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">5</div>
+            <span class="cat-tag red">CSO 직접이슈</span>
+            <span class="source-mini">데일리팜</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://dailypharm.com/user/news/343192" target="_blank">기형적 'CSO 수수료' 정조준…국회·정부, 후속 규제 예고</a></h3>
+          <p>국회 국정감사에서 CSO 평균 수수료율이 42.9%에 달하고 최대 60%인 품목도 다수라는 사실이 공식 확인됐다. 정은경 복지부 장관은 위탁계약서 98만 건 전수조사를 선언하며 후속 규제 강화를 예고했다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            복지부 전수조사 결과는 2027년 초 CSO 수수료 상한제 논의의 근거 자료로 활용될 가능성이 큽니다. 본인 계약서의 수수료율과 정산 조건을 미리 정비해두세요.
+          </div>
+        </div>
       </div>
-      <div class="meta-row">
-        <span class="meta-source">데일리팜</span>
-        <span class="meta-date">2026.12</span>
-        <span class="score-pill">88점</span>
-      </div>
-      <div class="news-title">
-        <a href="https://dailypharm.com/user/news/345190" target="_blank">
-          허리띠 졸라매거나 100% 베팅하거나…CSO 수수료 양극화
-        </a>
-      </div>
-      <div class="news-body">
-        제네릭 약가인하를 앞두고 수수료율을 낮추는 제약사와 신규 처방 확보를 위해 100% 수수료를 내건 곳이 공존하며 양극화가 심화되고 있다. 11월 한 달에만 10곳 이상 제약사가 품목 CSO 영업 종료를 통보했다.
-      </div>
-      <div class="insight-box">
-        <div class="ib-label">💡 CSO 실무 인사이트</div>
-        100% 수수료 품목은 단기 고수익이지만 지속 가능성을 검토해야 한다. 수수료 하향 조정 통보를 받은 품목은 품목별 수익 분석으로 계속 보유 여부를 판단하고, 더 높은 수수료 품목으로의 포트폴리오 전환 타이밍을 잡아야 한다.
-      </div>
-    </div>
-  </div>
 
-  <!-- CSO 직접 이슈 -->
-  <div class="section-head">
-    <div class="icon icon-red">🔴</div>
-    <h3>CSO 직접 이슈</h3>
-    <span class="cnt">4건</span>
-  </div>
-
-  <div class="news-grid">
-    <div class="news-card red">
-      <div class="news-num">4</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-red">CSO 운영</span>
-          <span class="badge badge-gray">데일리팜</span>
-          <span class="meta-date">2026.12</span>
-        </div>
-        <div class="news-title">
-          <a href="https://dailypharm.com/user/news/345193" target="_blank">
-            약가인하 앞둔 제약사들, CSO 영업 허수 줄이기 본격화
-          </a>
-        </div>
-        <div class="news-body">
-          제네릭 약가인하를 앞두고 국내 제약사들의 CSO 관리 방식이 달라지고 있다. 처방 실적 증빙에 원본 자료를 요구하는가 하면 4개월간 실적이 증빙되지 않은 거래처를 다른 CSO에 개방하는 사례도 등장했다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          처방 실적 원본 자료 제출이 의무화되는 추세다. ProMR의 EDI 자동정산 기능으로 실적 데이터를 즉시 추출·제출할 수 있도록 미리 준비해 두어야 계약 유지에 유리하다.
+      <div class="news-card cat-cso">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">6</div>
+            <span class="cat-tag red">CSO 직접이슈</span>
+            <span class="source-mini">데일리팜</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://dailypharm.com/user/news/345602" target="_blank">보령, 약가 재평가 21품목 '핀셋 CSO 수수료 인하'</a></h3>
+          <p>보령이 1차 약가 재평가 대상 21개 품목의 CSO 수수료를 선별 인하했다. 약가 조정이 확정된 품목부터 단계적으로 수수료를 낮추는 '핀셋 조정' 방식이 업계에 확산되는 추세다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            보령 취급 CSO는 해당 21개 품목의 수수료 변경 내역을 즉시 확인하고, ProMR 계약 관리 기능으로 품목별 조건 변경 이력을 기록해두는 것을 권장합니다.
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="news-card red">
-      <div class="news-num">5</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-red">수수료 100%</span>
-          <span class="badge badge-gray">데일리팜</span>
-          <span class="meta-date">2026.12</span>
-        </div>
-        <div class="news-title">
-          <a href="https://dailypharm.com/user/news/345046" target="_blank">
-            오스틴제약, 동절기 CSO 판촉 강화…'수수료 100%' 책정
-          </a>
-        </div>
-        <div class="news-body">
-          오스틴제약이 2026년 12월~2027년 3월 4개월간 클로틴정·오메크라정·노바텍정 등 주요 품목에 신규 처방 시 수수료 100%를 적용하는 동절기 프로모션을 실시한다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          동절기 100% 수수료 품목은 단기에 집중 영업하기 좋은 기회다. 오스틴제약 품목을 취급 중인 CSO라면 이 기간 내 신규 처방처 개발에 집중하고 성과를 보고서로 정리해 두자.
+      <div class="news-card cat-cso">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">7</div>
+            <span class="cat-tag red">CSO 직접이슈</span>
+            <span class="source-mini">블로터</span>
+            <span class="date-mini">2026.02</span>
+          </div>
+          <h3><a href="https://www.bloter.net/news/articleView.html?idxno=655387" target="_blank">대웅바이오, 약가인하 확정 안됐는데…CSO 수수료율 업계 첫 인하</a></h3>
+          <p>대웅바이오가 약가 인하가 확정되기도 전에 베아렌 계열 품목의 CSO 수수료율을 40%에서 35%로 먼저 인하했다. 업계에서는 대웅바이오가 선도적으로 수수료 조정에 나서면서 타 제약사도 비슷한 움직임에 나설 것으로 전망했다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            대웅바이오처럼 선제적 수수료 조정은 2026년 하반기부터 업계 표준이 되고 있습니다. 현재 계약된 품목의 약가 재평가 대상 여부를 미리 파악해 대비하세요.
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="news-card red">
-      <div class="news-num">6</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-red">CSO 정산</span>
-          <span class="badge badge-gray">데일리팜</span>
-          <span class="meta-date">2026.12</span>
-        </div>
-        <div class="news-title">
-          <a href="https://dailypharm.com/user/news/345134" target="_blank">
-            휴텍스제약, 17개 품목 품절…2개 품목 CSO 정산 중단
-          </a>
-        </div>
-        <div class="news-body">
-          휴텍스제약이 17개 품목 품절을 공지하고, 일부 품목의 CSO 수수료 정산을 중단한다고 밝혔다. 약가인하 여파로 11월 한 달에만 10개 이상 제약사에서 CSO 영업 종료·정산 중단 사례가 나타났다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          정산 중단 품목이 늘고 있다. 취급 품목의 제약사 재무 상태와 품절 현황을 주기적으로 확인하고, 대체 품목을 사전에 발굴해 두는 포트폴리오 관리가 필수다.
+      <div class="news-card cat-cso">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">8</div>
+            <span class="cat-tag red">파트너사 동향</span>
+            <span class="source-mini">트레이더스유니온</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://tradersunion.com/ko/news/companies/show/4083871-celltrion-diabetes-drugs-sales-strategy/" target="_blank">셀트리온제약, 액토스·네시나 CSO 판매 종료로 당뇨병 치료제 영업전략 조정</a></h3>
+          <p>셀트리온제약이 액토스, 액토스메트, 네시나, 네시나액트, 네시나메트 등 당뇨병 치료제 5개 품목의 CSO 위탁 판촉을 2026년 12월 31일부로 종료한다. 2027년 1월부터는 직접 영업으로 전환할 예정이다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            셀트리온제약 액토스·네시나 취급 CSO는 12월 말까지 미정산 수수료 완납을 반드시 확인하세요. 계약 종료 후 정산 기간 조항도 꼼꼼히 체크가 필요합니다.
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="news-card red">
-      <div class="news-num">7</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-red">CSO 편법영업</span>
-          <span class="badge badge-gray">히트뉴스</span>
-          <span class="meta-date">2026.12</span>
-        </div>
-        <div class="news-title">
-          <a href="https://www.hitnews.co.kr/news/articleView.html?idxno=81358" target="_blank">
-            DUR 떠도 외면? 편법으로 얼룩진 제약사 위장약 영업
-          </a>
-        </div>
-        <div class="news-body">
-          의약품안전사용서비스(DUR) 경고에도 예외 사유를 활용해 처방을 이어가도록 안내하는 편법 영업 행태가 적발됐다. 의료진에게 DUR 경고 우회법을 가르치는 CSO 영업 방식이 문제로 부각되고 있다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          DUR 경고 우회 안내는 명백한 불법 영업이다. 적발 시 계약 제약사도 연대 책임을 지게 되는 만큼, 이런 영업 관행은 즉시 중단하고 적법한 의약 정보 제공 방식으로 전환해야 한다.
-        </div>
-      </div>
     </div>
   </div>
 
-  <!-- 규제·정책 -->
-  <div class="section-head">
-    <div class="icon icon-blue">📋</div>
-    <h3>규제·정책</h3>
-    <span class="cnt">4건</span>
-  </div>
-
-  <div class="news-grid">
-    <div class="news-card blue">
-      <div class="news-num">8</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-blue">건보 정책</span>
-          <span class="badge badge-gray">약사공론</span>
-          <span class="meta-date">2026.10</span>
-        </div>
-        <div class="news-title">
-          <a href="https://www.kpanews.co.kr/news/articleView.html?idxno=546598" target="_blank">
-            약가우대 해주니 CSO 수수료로?…건보이사장·심평원장 "관리 필요"
-          </a>
-        </div>
-        <div class="news-body">
-          국정감사에서 제네릭 약가 우대 혜택이 연구개발이 아닌 CSO 판촉비로 전용되고 있다는 지적이 나왔다. 건보이사장과 심평원장 모두 CSO 수수료율 관리 필요성에 동의했다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          건보 주요 기관장이 직접 CSO 수수료 관리 필요성을 인정한 만큼, 수수료 상한제 입법 가능성이 높아졌다. 현재 고수수료 품목 의존도를 점검하고 다각화 전략을 수립해야 한다.
-        </div>
-      </div>
+  <!-- SECTION: 규제·정책 -->
+  <div class="news-section">
+    <div class="section-header">
+      <span class="section-icon">📋</span>
+      <h2>규제·정책</h2>
+      <span class="section-count">4건</span>
     </div>
+    <div class="news-grid">
 
-    <div class="news-card blue">
-      <div class="news-num">9</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-blue">업계 자율규제</span>
-          <span class="badge badge-gray">약사공론</span>
-          <span class="meta-date">2026.11</span>
-        </div>
-        <div class="news-title">
-          <a href="https://www.kpanews.co.kr/news/articleView.html?idxno=546959" target="_blank">
-            CSO 관리감독 체계 전면 개편…제약업계 '선제적 자정' 나선다
-          </a>
-        </div>
-        <div class="news-body">
-          한국제약바이오협회가 CSO 진입 요건 강화, 재위탁 제한, 제약사 관리감독 책임 확대 등 8대 제도 개선안을 발표했다. 정부 규제보다 선제적으로 자율 정화에 나서겠다는 선언이다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          업계 자율규제는 단순 권고이지만, 이를 선제적으로 준수하는 CSO가 제약사 파트너로 선호될 것이다. 협회 가이드라인에 맞춰 내부 규정을 선제적으로 정비하자.
+      <div class="news-card cat-policy">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">9</div>
+            <span class="cat-tag blue">규제·정책</span>
+            <span class="source-mini">메디칼업저버</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://www.monews.co.kr/news/articleView.html?idxno=415681" target="_blank">제약사 'CSO 관리책임' 주체로…12월 약사법 개정안 발의 전망</a></h3>
+          <p>보건복지부가 제약사에 CSO 관리·감독 책임을 부여하는 약사법 개정안을 국회와 협의 중이며, 이르면 12월 의원입법으로 발의될 전망이다. 재위탁 횟수 제한과 사전 동의 의무화도 포함될 예정이다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            개정안이 통과되면 제약사가 하위 CSO까지 관리 의무를 지게 됩니다. 재위탁 계약 관계를 명확히 정리하고, 단계별 위탁 구조를 간소화하는 것이 선제적 대응책입니다.
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="news-card blue">
-      <div class="news-num">10</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-blue">리베이트 단속</span>
-          <span class="badge badge-gray">아시아경제</span>
-          <span class="meta-date">2026.02</span>
-        </div>
-        <div class="news-title">
-          <a href="https://view.asiae.co.kr/article/2026021802574731394" target="_blank">
-            "상품권 깡에서 CSO 위탁까지"…동성제약, 2.5억 규모 리베이트 적발
-          </a>
-        </div>
-        <div class="news-body">
-          공정거래위원회가 동성제약이 영업사원을 CSO로 독립시킨 뒤 높은 수수료로 우회 리베이트를 제공한 사실을 적발해 시정명령을 내렸다. CSO를 리베이트 창구로 활용한 사례로 업계에 경종을 울렸다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          제약사 출신 영업사원이 CSO로 독립하는 경우 특별히 리베이트 연루 가능성을 경계해야 한다. 모든 거래는 지출보고서에 투명하게 기재하고, 의심스러운 고수수료 계약은 법적 검토 후 체결할 것.
+      <div class="news-card cat-policy">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">10</div>
+            <span class="cat-tag blue">규제·정책</span>
+            <span class="source-mini">메디칼업저버</span>
+            <span class="date-mini">2026.11~12</span>
+          </div>
+          <h3><a href="https://www.monews.co.kr/news/articleView.html?idxno=414837" target="_blank">CSO 규제 논의 '연내 마무리'…수수료·재위탁 손질</a></h3>
+          <p>복지부가 CSO 수수료 상한 체계, 재위탁 사전 보고 의무화, 신고 기준 강화 등 규제안을 연내 도출하기로 했다. 한국제약바이오협회 보고서에는 진입요건 강화 등 8가지 과제가 담겼다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            수수료 상한제가 도입되면 현재 40% 이상 수수료를 받는 품목의 수익성이 직격탄을 맞습니다. 2027년 계약 갱신 전에 현재 수수료율 현황을 ProMR로 품목별 정리해두세요.
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="news-card blue">
-      <div class="news-num">11</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-blue">CSO 신고제</span>
-          <span class="badge badge-gray">메디파나뉴스</span>
-          <span class="meta-date">2026.11</span>
-        </div>
-        <div class="news-title">
-          <a href="https://www.medipana.com/news/articleView.html?idxno=419310" target="_blank">
-            복지부, 제약 R&D 역량 확보와 CSO 고강도 감독 방안 조명
-          </a>
-        </div>
-        <div class="news-body">
-          보건복지부가 제약산업 혁신 민·관협의체에서 CSO 관리·감독 강화를 첫 안건으로 논의했다. 신고 CSO가 1만5849곳으로 정부 예상의 3배를 돌파하자 고강도 감독 방안을 본격 검토하기 시작했다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          정부 예상치의 3배인 CSO 난립은 추가 규제를 불가피하게 만든다. 신고 요건을 충족하고 교육을 이수한 적법 CSO만이 살아남을 환경이 된다. ProMR의 CSO 신고제 대응 기능을 반드시 활용하자.
+      <div class="news-card cat-policy">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">11</div>
+            <span class="cat-tag blue">규제·정책</span>
+            <span class="source-mini">데일리메디</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://dailymedi.com/news/news_view.php?wr_id=919097" target="_blank">제약사·CSO 의약품 지출보고서 '12월' 첫 공개</a></h3>
+          <p>제약사와 CSO가 의료인 등에 제공한 경제적 이익을 담은 지출보고서가 12월 20일경 처음으로 대국민 공개된다. 이는 CSO의 판촉 비용 투명성을 높이는 역사적 첫 공개로 업계의 긴장감이 높아지고 있다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            지출보고서 공개는 모든 판촉 활동이 외부에 노출된다는 의미입니다. 접대·기프트 등 경계선상 활동을 즉시 중단하고, 적법한 범위 내 영업으로 전환하세요.
+          </div>
         </div>
       </div>
+
+      <div class="news-card cat-policy">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">12</div>
+            <span class="cat-tag blue">규제·정책</span>
+            <span class="source-mini">약사공론</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://www.kpanews.co.kr/news/articleView.html?idxno=546959" target="_blank">CSO 관리감독 체계 전면 개편…제약업계 '선제적 자정' 나선다</a></h3>
+          <p>제약업계가 정부의 규제 강화에 앞서 자율적인 CSO 관리 체계를 도입하겠다고 나섰다. 표준계약서 보급, 불법 리베이트 자체 신고 채널 운영 등 선제적 자정 방안이 협회 차원에서 추진 중이다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            업계 자정 움직임은 향후 규제 완화의 여지를 만들 수 있습니다. 표준계약서가 도입되면 불공정 조항 협상력이 높아지므로, 협회 가이드라인 발표에 주목하세요.
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 
-  <!-- 시장·처방 동향 -->
-  <div class="section-head">
-    <div class="icon icon-green">📈</div>
-    <h3>시장·처방 동향</h3>
-    <span class="cnt">3건</span>
-  </div>
-
-  <div class="news-grid">
-    <div class="news-card green">
-      <div class="news-num">12</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-green">시장 분석</span>
-          <span class="badge badge-gray">메디파나뉴스</span>
-          <span class="meta-date">2026.12</span>
-        </div>
-        <div class="news-title">
-          <a href="https://www.medipana.com/news/articleView.html?idxno=423219" target="_blank">
-            CSO 2품목 이상 처방전, 3건 중 1건에 같은 제약사 약
-          </a>
-        </div>
-        <div class="news-body">
-          CSO가 취급하는 2개 이상의 품목이 포함된 처방전을 분석한 결과 3건 중 1건에는 같은 제약사의 약이 2개 이상 담겨 있는 것으로 나타났다. 집중 처방 패턴이 강해지고 있음을 보여준다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          같은 제약사 복수 품목을 취급하면 한 번의 방문에서 여러 품목을 처방받는 효과가 있다. 단일 품목보다 동일 제약사 내 품목 패키지 계약이 영업 효율을 높이는 전략임을 데이터가 뒷받침한다.
-        </div>
-      </div>
+  <!-- SECTION: 시장·처방 동향 -->
+  <div class="news-section">
+    <div class="section-header">
+      <span class="section-icon">📈</span>
+      <h2>시장·처방 동향</h2>
+      <span class="section-count">3건</span>
     </div>
+    <div class="news-grid">
 
-    <div class="news-card green">
-      <div class="news-num">13</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-green">시장 재편</span>
-          <span class="badge badge-gray">MTN</span>
-          <span class="meta-date">2026.09</span>
-        </div>
-        <div class="news-title">
-          <a href="https://news.mtn.co.kr/news-detail/2026092116104933358" target="_blank">
-            제네릭·CSO 구조 재편 가속화…제약사 영업망 지각변동
-          </a>
-        </div>
-        <div class="news-body">
-          제네릭 약가인하와 CSO 규제 강화가 맞물리면서 제약사 영업망 전반에 지각변동이 일어나고 있다. 대형사도 CSO 도입을 검토하는 반면 CSO 의존도가 높은 중소사는 타격이 클 것으로 전망된다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          대형 제약사가 CSO 시장에 진입하면 경쟁이 치열해지지만 더 좋은 품목을 취급할 기회가 생긴다. 대형사 CSO 담당자와 사전 접촉하고 역량을 증명해 두는 것이 중요하다.
+      <div class="news-card cat-market">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">13</div>
+            <span class="cat-tag green">시장·처방</span>
+            <span class="source-mini">메디칼업저버</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://www.monews.co.kr/news/articleView.html?idxno=416087" target="_blank">원외 ETC 브랜드 절반 'CSO'…처방전 4장 중 3장에 포함</a></h3>
+          <p>BRP커넥트 분석에 따르면 원외 ETC 브랜드 1만577개 중 5131개(48.5%)가 CSO 취급 품목이며, 처방전 4장 중 3장에 CSO 품목이 포함되는 것으로 나타났다. CSO의 의약품 시장 지배력을 보여주는 수치다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            처방 커버리지 측면에서 CSO의 영향력이 매우 높습니다. 취급 품목의 처방 커버 비율을 모니터링해 영업력 집중 방향을 최적화하세요.
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="news-card green">
-      <div class="news-num">14</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-green">항응고제</span>
-          <span class="badge badge-gray">네이트뉴스</span>
-          <span class="meta-date">2026.11</span>
-        </div>
-        <div class="news-title">
-          <a href="https://m.news.nate.com/view/20261117n13003" target="_blank">
-            약가인하 여파에도 21개사 뛰어든 항응고제 시장
-          </a>
-        </div>
-        <div class="news-body">
-          약가인하 여파에도 불구하고 항응고제 제네릭 시장에 21개 제약사가 참여하며 치열한 처방 경쟁이 벌어지고 있다. 대부분 CSO 영업을 채택하며 처방 확보에 나서고 있다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          다수 제약사가 경쟁하는 항응고제 시장은 수수료 경쟁이 치열하다. 단순 경쟁보다는 차별화된 의약 정보 제공 역량을 갖춘 CSO가 선택될 것이므로, 제품 전문성 강화에 집중하자.
+      <div class="news-card cat-market">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">14</div>
+            <span class="cat-tag green">시장·처방</span>
+            <span class="source-mini">메디칼타임즈</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://medicaltimes.com/Users/News/NewsView.html?ID=1167365" target="_blank">약가인하 칼바람에 제약 영업 흔들…대형사도 CSO 검토</a></h3>
+          <p>신풍제약이 의원급 영업조직을 해체하고 CSO로 전환했으며, 보령 등 대형 제약사도 외부 영업 위탁을 검토하기 시작했다. 약가 인하로 직접 영업 비용 부담이 커지면서 CSO 외주화 추세가 대형사로 확산되고 있다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            대형 제약사들이 CSO로 전환하면 취급 품목의 질과 처방 규모가 커질 수 있습니다. 대형사 신규 CSO 계약 공모에 적극 참여하고, 역량을 증명할 수 있는 실적 데이터를 준비하세요.
+          </div>
         </div>
       </div>
+
+      <div class="news-card cat-market">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">15</div>
+            <span class="cat-tag green">시장·처방</span>
+            <span class="source-mini">팜뉴스</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://www.pharmnews.com/news/articleView.html?idxno=308847" target="_blank">[아듀 2026] '약가 압박'과 '혁신 보상' 줄다리기…전환점 맞은 제약정책</a></h3>
+          <p>팜뉴스가 2026년 제약 정책을 결산했다. 제네릭 약가 45% 개편, CSO 수수료 조사, 편의점 안전상비약 규제 완화 논쟁까지 겹치면서 2026년이 국내 제약산업의 구조적 전환점이 됐다는 평가다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            2026년의 변화는 2027년 CSO 시장을 더욱 압박할 전망입니다. 품목 포트폴리오 다변화와 함께 ProMR 등 디지털 영업 도구로 생산성을 높이는 것이 생존 전략입니다.
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 
-  <!-- 신제품·제네릭 -->
-  <div class="section-head">
-    <div class="icon icon-purple">💊</div>
-    <h3>신제품·제네릭 동향</h3>
-    <span class="cnt">1건</span>
-  </div>
+  <!-- SECTION: 신제품·제네릭 -->
+  <div class="news-section">
+    <div class="section-header">
+      <span class="section-icon">💊</span>
+      <h2>신제품·제네릭</h2>
+      <span class="section-count">3건</span>
+    </div>
+    <div class="news-grid">
 
-  <div class="news-grid">
-    <div class="news-card purple">
-      <div class="news-num">15</div>
-      <div class="news-content">
-        <div class="badge-row">
-          <span class="badge badge-purple">제네릭 약가</span>
-          <span class="badge badge-gray">메디칼타임즈</span>
-          <span class="meta-date">2026.12</span>
-        </div>
-        <div class="news-title">
-          <a href="https://www.medicaltimes.com/Mobile/News/NewsView.html?ID=1167938" target="_blank">
-            제네릭 약가 53.55%→45%…혁신 신약·필수약 지원은 강화
-          </a>
-        </div>
-        <div class="news-body">
-          정부가 신규 등재 제네릭 약가 산정률을 53.55%에서 45%로 낮추는 약가제도 개편을 확정했다. 혁신형 제약기업 제네릭은 60% 우대를 유지하며, 기등재 의약품은 2027년 4월부터 단계적으로 조정된다.
-        </div>
-        <div class="insight-box">
-          <div class="ib-label">💡 CSO 실무 인사이트</div>
-          약가인하로 CSO 수수료의 절대 금액이 줄어든다. 혁신형 제약기업 품목(60% 우대)은 상대적으로 수익성이 유지되므로 혁신형 제약사 품목 위주로 포트폴리오를 재편하는 것이 현명하다.
+      <div class="news-card cat-generic">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">+1</div>
+            <span class="cat-tag yellow">신제품·제네릭</span>
+            <span class="source-mini">메디칼타임즈</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://www.medicaltimes.com/Mobile/News/NewsView.html?ID=1167938" target="_blank">제네릭 약가 53.55%→45%…혁신 신약·필수약 지원은 강화</a></h3>
+          <p>건강보험정책심의위원회가 제네릭 약가 산정률을 53.55%에서 45%로 낮추는 안을 의결했다. 2026년 8월부터 신규 등재 제네릭에 적용되며, 기등재 품목은 2027년 4월부터 단계적으로 조정될 예정이다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            2027년 4월 이후 기존 취급 제네릭 품목의 약가가 하락하면 수수료 절대 금액도 줄어듭니다. 지금부터 혁신형 기업 품목이나 고가 제네릭 중심으로 포트폴리오를 재편하세요.
+          </div>
         </div>
       </div>
+
+      <div class="news-card cat-generic">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">+2</div>
+            <span class="cat-tag yellow">신제품·제네릭</span>
+            <span class="source-mini">메디팜스투데이</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://www.apsk.co.kr/news/articleView.html?idxno=540976" target="_blank">당뇨신약 '듀비에' 첫 제네릭 등장…200억 로베글리타존 시장 경쟁 예고</a></h3>
+          <p>종근당의 당뇨 신약 듀비에(로베글리타존)에 대한 첫 번째 제네릭이 허가를 받으며 200억 원 규모 시장 경쟁이 본격화될 전망이다. 복수의 CSO가 제네릭 영업 계약을 추진하고 있는 것으로 알려졌다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            신규 제네릭 출시 초기에 계약을 확보하면 처방처 선점 효과가 큽니다. 로베글리타존 제네릭 관련 CSO 계약 공모 정보를 주시하세요.
+          </div>
+        </div>
+      </div>
+
+      <div class="news-card cat-generic">
+        <div class="news-card-inner">
+          <div class="news-card-meta">
+            <div class="num-badge">+3</div>
+            <span class="cat-tag yellow">신제품·제네릭</span>
+            <span class="source-mini">메디칼타임즈</span>
+            <span class="date-mini">2026.12</span>
+          </div>
+          <h3><a href="https://www.medicaltimes.com/Users/News/NewsView.html?ID=1159616" target="_blank">처방 무좀약 주블리아 제네릭 공세 시작…CSO 활용 박차</a></h3>
+          <p>처방용 무좀 치료제 주블리아의 제네릭 경쟁이 본격화되면서 복수의 중소 제약사들이 CSO를 통한 영업 확대에 나서고 있다. 피부과 중심의 처방처 확보 경쟁이 치열해지고 있다.</p>
+          <div class="insight-box">
+            <strong>💡 CSO 실무 인사이트</strong>
+            주블리아 제네릭은 피부과 전문 처방처 커버리지가 핵심입니다. 현재 피부과 담당 거래처 수와 처방 실적을 근거로 제약사에 적극 어필하면 계약 성공률을 높일 수 있습니다.
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 
-  <!-- PROMR FEATURES BLOCK -->
+</div><!-- /container -->
+
+<!-- PROMR FEATURES BLOCK -->
+<div class="container">
   <div class="promr-features">
-    <div class="header">
-      <div class="tag">🚀 CSO·CMR 전용 플랫폼 No.1 · 특허 등록</div>
-      <h2>프로엠알(ProMR)로<br>제약영업의 모든 것을 관리하세요</h2>
-      <p>신고제 대응부터 EDI 정산까지 — CSO가 필요한 모든 기능이 한 곳에</p>
-    </div>
+    <h2><span>ProMR</span>로 CSO 영업을 스마트하게</h2>
+    <p class="promr-sub">CSO·CMR 전용 제약영업 SaaS 플랫폼 No.1 · 특허 등록</p>
     <div class="features-grid">
-      <div class="feat-card">
-        <div class="feat-icon">⚡</div>
-        <h4>EDI 자동정산</h4>
-        <p>처방 데이터 자동 집계로 수수료 정산 오류를 없애고 정산 시간을 90% 단축합니다.</p>
+      <div class="feature-item">
+        <div class="fi-icon">🧾</div>
+        <div class="fi-title">① EDI 자동정산</div>
+        <div class="fi-desc">약국·병원 EDI 데이터를 자동으로 수집해 수수료를 정확하게 계산합니다.</div>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon">📋</div>
-        <h4>CSO 신고제 완벽 대응</h4>
-        <p>지출보고서 작성·보관 자동화로 약사법 의무를 간편하게 이행합니다.</p>
+      <div class="feature-item">
+        <div class="fi-icon">📋</div>
+        <div class="fi-title">② CSO 신고제 완벽 대응</div>
+        <div class="fi-desc">2024년 10월 시행된 의약품판촉영업자 신고제 요건을 완벽히 충족합니다.</div>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon">🗄️</div>
-        <h4>계약·지출 5년 보관</h4>
-        <p>모든 계약서와 지출 내역을 클라우드에 안전하게 5년 보관, 감사 대응도 OK.</p>
+      <div class="feature-item">
+        <div class="fi-icon">🗄️</div>
+        <div class="fi-title">③ 계약·지출 5년 보관</div>
+        <div class="fi-desc">지출보고서 공개 대비, 위탁계약서와 지출 내역을 법정 보관 기간 동안 안전하게 저장합니다.</div>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon">🤝</div>
-        <h4>제약사-CSO 매칭</h4>
-        <p>신규 품목을 찾는 CSO와 영업 파트너를 찾는 제약사를 연결합니다.</p>
+      <div class="feature-item">
+        <div class="fi-icon">🤝</div>
+        <div class="fi-title">④ 제약사-CSO 매칭</div>
+        <div class="fi-desc">신규 품목 계약 기회를 발굴할 수 있는 제약사-CSO 매칭 플랫폼을 제공합니다.</div>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon">📊</div>
-        <h4>품목별 수익 분석</h4>
-        <p>품목별 수익성을 실시간으로 분석해 포트폴리오 최적화를 돕습니다.</p>
+      <div class="feature-item">
+        <div class="fi-icon">📊</div>
+        <div class="fi-title">⑤ 품목별 수익 분석</div>
+        <div class="fi-desc">약가 인하 시나리오별 수익 시뮬레이션으로 포트폴리오 최적화를 지원합니다.</div>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon">📱</div>
-        <h4>모바일 영업 지원</h4>
-        <p>Android·iOS 앱으로 현장에서 즉시 처방 기록·보고서 작성이 가능합니다.</p>
+      <div class="feature-item">
+        <div class="fi-icon">📱</div>
+        <div class="fi-title">⑥ 모바일 영업 지원</div>
+        <div class="fi-desc">현장 영업 MR의 처방처 방문, 실적 입력, 보고서 작성을 모바일로 간편하게 처리합니다.</div>
       </div>
     </div>
-    <div class="cta-row">
-      <a href="https://promr.co.kr" class="btn-cta-main" target="_blank">🆓 무료로 시작하기</a>
-      <a href="https://play.google.com/store/apps/details?id=kr.co.promr" class="btn-cta-store" target="_blank">📱 Google Play</a>
-      <a href="https://apps.apple.com/kr/app/pro-mr/id1602955117" class="btn-cta-store" target="_blank">🍎 App Store</a>
+    <div class="promr-cta">
+      <a href="https://promr.co.kr" target="_blank" class="cta-btn primary">🌐 무료로 시작하기</a>
+      <a href="https://play.google.com/store/apps/details?id=kr.co.promr" target="_blank" class="cta-btn app">🤖 Google Play</a>
+      <a href="https://apps.apple.com/kr/app/pro-mr/id1602955117" target="_blank" class="cta-btn app">🍎 App Store</a>
     </div>
   </div>
-
-</div><!-- /.container -->
+</div>
 
 <!-- FOOTER -->
 <footer>
   <div class="container">
-    <div class="sources">
-      <strong>출처 언론사:</strong><br>
-      히트뉴스(hitnews.co.kr) · 데일리팜(dailypharm.com) · 데일리메디(dailymedi.com) ·
-      메디칼타임즈(medicaltimes.com) · 메디칼업저버(monews.co.kr) · 팜뉴스(pharmnews.com) ·
-      약사공론(kpanews.co.kr) · 약업신문(yakup.com) · 메디파나뉴스(medipana.com)
+    <strong>CSO 위클리 매거진 | 2026년 12월 10일 · 50주차</strong>
+    <p style="margin-top:6px;">본 뉴스레터는 ProMR이 CSO·CMR 종사자를 위해 주요 언론사 기사를 수집·요약하여 제공합니다.</p>
+    <p>수록된 기사는 각 언론사의 저작권에 따르며, 원문 링크를 통해 확인하시기 바랍니다.</p>
+    <div class="sources" style="margin-top:14px;">
+      <span class="source-pill">히트뉴스</span>
+      <span class="source-pill">데일리팜</span>
+      <span class="source-pill">데일리메디</span>
+      <span class="source-pill">메디칼타임즈</span>
+      <span class="source-pill">메디칼업저버</span>
+      <span class="source-pill">팜뉴스</span>
+      <span class="source-pill">약사공론</span>
+      <span class="source-pill">약업신문</span>
+      <span class="source-pill">메디팜스투데이</span>
+      <span class="source-pill">시사저널e</span>
+      <span class="source-pill">블로터</span>
+      <span class="source-pill">메디파나뉴스</span>
     </div>
-    <div class="copy">
-      © 2026 CSO 위클리 매거진 · Powered by ProMR (promr.co.kr) · 매주 금요일 자동 발행
-      <br>본 매거진의 뉴스는 각 언론사 원문 기사를 요약한 것으로, 투자·의료·법적 조언이 아닙니다.
-    </div>
+    <p style="margin-top:16px; font-size:10px; color:rgba(255,255,255,0.3);">
+      © 2026 ProMR · <a href="https://promr.co.kr" style="color:rgba(255,255,255,0.4);">promr.co.kr</a> ·
+      자동발행: CSO 위클리 봇 (cso-bot@promr.co.kr)
+    </p>
   </div>
 </footer>
 
